@@ -17,15 +17,15 @@ I'm a passionate **Full-Stack Developer** and **Python Enthusiast** with a focus
 ---
 
 ### 🔐 **Cybersecurity Interests:**  
-- Vulnerability Scanning & Exploit Development  
-- Ethical Hacking Tools & Techniques  
+- Vulnerability Scanning & Exploit Development** 
+- Ethical Hacking Tools & Techniques**  
 
 ---
 
 ### 🌱 **Currently Learning:**  
-- Machine Learning,Computer Networking
--Design Analysis And Algorithm
---Graph Theory
+- Machine Learning,Computer Networking**
+- Design Analysis And Algorithm**
+- Graph Theory**
 ---
 
 ### 🌐 **Connect with Me:**  
