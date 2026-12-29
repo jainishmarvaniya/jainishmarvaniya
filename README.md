@@ -1,36 +1,136 @@
-# Hello, I'm Jainish Marvaniya! 👋  
-I'm a passionate **Full-Stack Developer** and **Python Enthusiast** with a focus on **Cybersecurity**. I enjoy building web apps, exploring Python for security, and automating tasks.
+
+
+\<div align="center">
+
+# 👋 Hi, I'm Jainish Marvaniya
+
+### 🚀 Full Stack Developer | Flutter Developer | AI & ML Enthusiast
+
+\<img src="[https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=25&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub!;Flutter+App+Developer;Full+Stack+Web+Developer;React+%7C+Node.js+%7C+MongoDB;Exploring+AI+%26+Machine+Learning;Always+Learning+New+Things+%F0%9F%9A%80](https://readme-typing-svg.herokuapp.com?font=Poppins\&weight=600\&size=25\&duration=3000\&pause=1000\&color=00C2FF\&center=true\&vCenter=true\&width=700\&lines=Welcome+to+my+GitHub!;Flutter+App+Developer;Full+Stack+Web+Developer;React+%7C+Node.js+%7C+MongoDB;Exploring+AI+%26+Machine+Learning;Always+Learning+New+Things+%F0%9F%9A%80)" />
+
+\<p> \<img src="[https://komarev.com/ghpvc/?username=jainishmarvaniya&label=Profile+Views&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=jainishmarvaniya\&label=Profile+Views\&color=0e75b6\&style=for-the-badge)"/> \<img src="[https://img.shields.io/github/followers/jainishmarvaniya?style=for-the-badge](https://img.shields.io/github/followers/jainishmarvaniya?style=for-the-badge)"/> \<img src="[https://img.shields.io/github/stars/jainishmarvaniya?style=for-the-badge](https://img.shields.io/github/stars/jainishmarvaniya?style=for-the-badge)"/> \</p>
+
+\</div>
 
 ---
 
-### 🛠️ **Technologies & Tools:**  
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/-Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb)
+# 💫 About Me
 
-
----
-
-### 🔐 **Cybersecurity Interests:**  
-- Vulnerability Scanning & Exploit Development** 
-- Ethical Hacking Tools & Techniques**  
+- 🎓 Computer Science Engineering Student
+- 📱 Flutter Application Developer
+- 🌐 Full Stack Web Developer
+- ⚛️ React & Next.js Developer
+- 🟢 Node.js & Express.js Backend Developer
+- 🤖 AI & Machine Learning Enthusiast
+- 💾 Interested in Database Management & API Development
+- 🎯 Goal: Become a Professional Software Engineer
 
 ---
 
-### 🌱 **Currently Learning:**  
-- Machine Learning,Computer Networking**
-- Design Analysis And Algorithm**
-- Graph Theory**
+# 🚀 Tech Stack
+
+### 💻 Programming Languages
+
+\<p> \<img src="[https://skillicons.dev/icons?i=dart,js,python,c,cpp,html,css](https://skillicons.dev/icons?i=dart,js,python,c,cpp,html,css)"/> \</p>
+
+### ⚡ Frameworks & Libraries
+
+\<p> \<img src="[https://skillicons.dev/icons?i=flutter,react,nextjs,nodejs,express,tailwind,bootstrap](https://skillicons.dev/icons?i=flutter,react,nextjs,nodejs,express,tailwind,bootstrap)"/> \</p>
+
+### 🗄️ Database & Cloud
+
+\<p> \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,firebase](https://skillicons.dev/icons?i=mongodb,mysql,firebase)"/> \</p>
+
+### 🛠️ Tools & Technologies
+
+\<p> \<img src="[https://skillicons.dev/icons?i=git,github,vscode,androidstudio,figma,postman](https://skillicons.dev/icons?i=git,github,vscode,androidstudio,figma,postman)"/> \</p>
+
 ---
 
-### 🌐 **Connect with Me:**  
-  [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github)](https://github.com/jainishmarvaniya)  
+# 📊 GitHub Analytics
+
+\<div align="center">
+
+\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=jainishmarvaniya&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=jainishmarvaniya\&show_icons=true\&theme=tokyonight\&hide_border=true)"/>
+
+\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=jainishmarvaniya&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=jainishmarvaniya\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
+
+\<br/>
+
+\<img src="[https://streak-stats.demolab.com?user=jainishmarvaniya&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=jainishmarvaniya\&theme=tokyonight\&hide_border=true)"/>
+
+\</div>
 
 ---
 
-🌟 **Fun Fact:** I love automating things with Python, securing web applications, and building side projects with React!
+# 📈 Contribution Graph
+
+\<div align="center">
+
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=jainishmarvaniya&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=jainishmarvaniya\&theme=tokyo-night\&hide_border=true)"/>
+
+\</div>
+
+---
+
+# 🏆 Featured Projects
+
+### 🕉️ Bhagwat Git
+
+A project dedicated to Bhagwat-related content and information.
+
+### 🎓 Student Management System
+
+A management system designed to manage student information and academic records efficiently.
+
+**Technologies:** React, Node.js, Express.js, MongoDB
+
+### 📈 TCS Stock Price Prediction
+
+A Machine Learning project focused on analyzing historical TCS stock market data and predicting stock prices.
+
+**Technologies:** Python, Machine Learning, Pandas, NumPy, Scikit-learn
+
+### 💍 Matrimony App
+
+A Flutter-based matrimony application designed to manage member profiles, search members, and explore suitable life-partner profiles.
+
+**Technologies:** Flutter, Dart, Firebase / Backend API
+
+---
+
+# 🌟 Current Focus
+
+- 🚀 Advanced Flutter Development
+- 🌐 Full Stack Web Development
+- ⚙️ Backend & REST API Development
+- 🧠 Artificial Intelligence & Machine Learning
+- 📊 Data Analysis & Predictive Modeling
+- ☁️ Application Deployment
+
+---
+
+# 🤝 Let's Connect
+
+\<div align="center">
+
+\<a href="[https://github.com/jainishmarvaniya](https://github.com/jainishmarvaniya)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+
+\<a href="[https://www.linkedin.com/](https://www.linkedin.com/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
+
+\<a href="mailto\:YOUR_EMAIL\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
+
+\</div>
+
+---
+
+\<div align="center">
+
+## ⭐ Thanks for Visiting!
+
+### Keep Learning | Keep Building | Keep Growing 🚀
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00C2FF,100:6C63FF&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00C2FF,100:6C63FF\&height=120\&section=footer)"/>
+
+\</div>
+
