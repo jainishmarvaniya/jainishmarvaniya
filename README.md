@@ -69,9 +69,9 @@
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=jainishMarvaniya&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=jainishmarvaniya&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats"/>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jainishMarvaniya&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jainishmarvaniya&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 
 <br/><br/>
 
@@ -113,7 +113,7 @@ A Machine Learning project focused on analyzing historical TCS stock market data
 
 A Flutter-based matrimony application designed to manage member profiles, search members, and explore suitable life-partner profiles.
 
-**Technologies:** Flutter, Dart, Firebase / Backend API
+**Technologies:** Flutter, Dart
 
 ---
 
