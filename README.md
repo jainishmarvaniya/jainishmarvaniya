@@ -30,12 +30,19 @@
 
 ---
 
+# 🚀 Currently Learning
+- Deep Learning
+- Devops and Cloud computing
+- Cyber Security
+
+---
+
 # 🚀 My Tech Stack
 
 ### 💻 Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=dart,js,python,c,cpp,html,css" alt="Programming Languages"/>
+<img src="https://skillicons.dev/icons?i=dart,js,python,c,html,css" alt="Programming Languages"/>
 </p>
 
 ### ⚡ Frameworks & Libraries
@@ -53,7 +60,7 @@
 ### 🛠️ Tools & Technologies
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,figma,postman" alt="Tools"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,postman" alt="Tools"/>
 </p>
 
 ---
@@ -62,9 +69,9 @@
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=jainishmarvaniya&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=jainishMarvaniya&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats"/>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jainishmarvaniya&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jainishMarvaniya&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 
 <br/><br/>
 
@@ -113,10 +120,7 @@ A Flutter-based matrimony application designed to manage member profiles, search
 # 🌟 Current Focus
 
 - 🚀 Advanced Flutter Development
-- 🌐 Full Stack Web Development
-- ⚙️ Backend & REST API Development
-- 🧠 Artificial Intelligence & Machine Learning
-- 📊 Data Analysis & Predictive Modeling
+- 🧠 Deep Learning
 - ☁️ Cloud & Application Deployment
 
 ---
@@ -129,23 +133,13 @@ A Flutter-based matrimony application designed to manage member profiles, search
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
-<a href="https://www.linkedin.com/">
+<a href="https://www.linkedin.com/in/jainish-marvaniya-242361398?utm_source=share_via&utm_content=profile&utm_medium=member_android">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
-<a href="mailto:YOUR_EMAIL@gmail.com">
+<a href="mailto:jainishmarvaniya10@gmail.com">
 <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
-
-</div>
-
----
-
-# 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/jainishmarvaniya/jainishmarvaniya/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake"/>
 
 </div>
 
